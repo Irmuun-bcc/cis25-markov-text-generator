@@ -9,15 +9,14 @@ using namespace std;
 int main() {
     srand(time(0)); 
 
-    // Set the fixed filename here
     string filename = "input.txt"; 
     int order, numToGenerate;
 
-    // The program no longer asks for a filename
     cout << "Using fixed file: " << filename << endl;
     
     cout << "Enter order (1, 2, or 3): ";
     cin >> order;
+
     cout << "Enter number of words to generate: ";
     cin >> numToGenerate;
 
@@ -26,7 +25,6 @@ int main() {
     static string prefixes[MAX_WORDS];
     static string suffixes[MAX_WORDS];
 
-    // Call readWordsFromFile using the fixed filename
     int numWords = readWordsFromFile(filename, words, MAX_WORDS); 
     
     if (numWords == -1) {
